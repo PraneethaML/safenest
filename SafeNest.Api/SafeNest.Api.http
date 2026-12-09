@@ -1,0 +1,6 @@
+@SafeNest.Api_HostAddress = http://localhost:5118
+
+GET {{SafeNest.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
