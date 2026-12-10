@@ -32,6 +32,11 @@ ASP.NET Core 10 to learn .NET, coming from Rails.
 - Validation: attributes for single fields, IValidatableObject for multi-field rules.
 - Rails comparison: a request DTO does the same job as strong parameters (params.require(:quote).permit(:age, :destination, ...)), but as a class, with validations on it.
 
+### DI lifetimes
+- Singleton = one instance for the app; Scoped = one per request; Transient = new each time.
+- QuoteService is a singleton only because it holds quotes in memory.
+- Will become Scoped when it uses EF Core's DbContext.
+
 ## Next steps
 - Understand controllers, then build QuotesController
 

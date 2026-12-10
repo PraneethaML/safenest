@@ -8,6 +8,6 @@ public class Quote
 	public DateOnly StartDate { get; set; }
 	public DateOnly EndDate { get; set; }
 	public decimal Premium { get; set; }
-	public DateOnly CreatedAt { get; set; }
+	public DateTime CreatedAt { get; set; }
 	public DateOnly ExpiresAt { get; set; }
 }
