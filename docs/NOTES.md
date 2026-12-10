@@ -26,6 +26,13 @@ ASP.NET Core 10 to learn .NET, coming from Rails.
 
 ## Concepts learned
 - Term: my own explanation, Rails equivalent
+### DTOs
+- A DTO defines what the client may send or receive.
+- Separate from the Quote model so clients can't set Premium or Id (over-posting).
+- Validation: attributes for single fields, IValidatableObject for multi-field rules.
+- Rails comparison: a request DTO does the same job as strong parameters (params.require(:quote).permit(:age, :destination, ...)), but as a class, with validations on it.
 
 ## Next steps
 - Understand controllers, then build QuotesController
+
+
